@@ -41,7 +41,6 @@ month	Apr	ມ.ສ.
 	ArtCraft on GitHub	ArtCraft ເທິງ GitHub
 	ArtCraft on {name}	ArtCraft ເທິງ {name}
 month	Aug	ສ.ຫ.
-	Auto	ອັດຕະໂນມັດ
 	Automatically download and install updates	ດາວໂຫຼດ ແລະ ຕິດຕັ້ງການອັບເດດໂດຍອັດຕະໂນມັດ
 	Available to install	ພ້ອມໃຫ້ຕິດຕັ້ງ
 	Cancel download	ຍົກເລີກການດາວໂຫຼດ
@@ -54,13 +53,11 @@ month	Aug	ສ.ຫ.
 	Click to enlarge	ຄລິກເພື່ອຂະຫຍາຍ
 	Click to reverse the order	ຄລິກເພື່ອປີ້ນລຳດັບ
 	Click to sort by this column	ຄລິກເພື່ອຈັດລຽງຕາມຖັນນີ້
-	Close (Esc)	ປິດ (Esc)
 	Coming soon	ໄວໆນີ້
 cadcraft	Computer-aided design and drafting	ການອອກແບບ ແລະ ແຕ້ມແບບດ້ວຍຄອມພິວເຕີ
 	Couldn't change the login item: {e}	ບໍ່ສາມາດປ່ຽນລາຍການເປີດຕອນເຂົ້າລະບົບໄດ້: {e}
 	Couldn't check for updates: {f}	ບໍ່ສາມາດກວດສອບການອັບເດດໄດ້: {f}
 @msg	couldn't move {path} to Trash ({reason}). Remove it in Finder instead.	ບໍ່ສາມາດຍ້າຍ {path} ໄປຖັງຂີ້ເຫຍື້ອໄດ້ ({reason}). ກະລຸນາລຶບໃນ Finder ແທນ.
-@msg	Couldn't open {name}: {e}	ບໍ່ສາມາດເປີດ {name} ໄດ້: {e}
 @msg	couldn't use install folder {path}: {reason}	ບໍ່ສາມາດໃຊ້ໂຟນເດີຕິດຕັ້ງ {path} ໄດ້: {reason}
 	Craft App Suite	Craft App Suite
 	Custom folders use AppImage on Linux.	ໂຟນເດີແບບກຳນົດເອງຈະໃຊ້ AppImage ເທິງ Linux.
@@ -204,7 +201,6 @@ month	Sep	ກ.ຍ.
 	Show in Files	ສະແດງໃນ Files
 	Show in Finder	ສະແດງໃນ Finder
 	Show the window on the current desktop	ສະແດງໜ້າຕ່າງເທິງເດສທັອບປັດຈຸບັນ
-	Sort	ຈັດລຽງ
 @id	sort.inspired	ໄດ້ແຮງບັນດານໃຈຈາກ
 @id	sort.installed	ເວີຊັນທີ່ຕິດຕັ້ງ
 @id	sort.latest	ເວີຊັນຫຼ້າສຸດ

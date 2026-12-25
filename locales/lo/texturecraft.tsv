@@ -58,7 +58,6 @@
 	Advanced settings	ການຕັ້ງຄ່າຂັ້ນສູງ
 	Aligned: the offset set by the first stroke is kept. V + click sets a new source.	ຈັດແນວ: ໄລຍະເລື່ອນທີ່ກຳນົດໂດຍຮອຍແປງທຳອິດຈະຖືກຮັກສາໄວ້. V + ຄລິກ ເພື່ອກຳນົດແຫຼ່ງໃໝ່.
 	Alignment and culling	ການຈັດແນວ ແລະ ການຕັດດ້ານຫຼັງ
-	All	ທັງໝົດ
 	All layers	ທຸກຊັ້ນ
 	Alphas	ອັນຟາ (Alphas)
 	Also bound to {item} ({menu})	ຍັງຜູກມັດກັບ {item} ({menu}) ນຳອີກ
@@ -87,7 +86,6 @@
 	ArtCraft website...	ເວັບໄຊ ArtCraft...
 	Assets	ຊັບພະຍາກອນ
 	Attenuation	ການຫຼຸດຄວາມເຂັ້ມ
-	Auto	ອັດຕະໂນມັດ
 	Auto Tonemapping	ການປັບໂທນສີອັດຕະໂນມັດ
 	Automatic (from the mesh UVs)	ອັດຕະໂນມັດ (ຈາກ UV ຂອງໂຄງຕາໜ່າງ)
 	Autosave every	ບັນທຶກອັດຕະໂນມັດທຸກໆ
@@ -159,7 +157,6 @@
 	Click the mesh to place the decal	ຄລິກໃສ່ໂຄງຕາໜ່າງ ເພື່ອວາງດີຄອລ
 	Click, then press the new shortcut (Esc cancels)	ຄລິກ, ແລ້ວກົດປຸ່ມລັດໃໝ່ (Esc ເພື່ອຍົກເລີກ)
 	Click: turn this channel on or off. Alt+click: this channel only	ຄລິກ: ເປີດ ຫຼື ປິດຊ່ອງນີ້. Alt+ຄລິກ: ສະເພາະຊ່ອງນີ້
-	Clone	ໂຄລນ
 	Closed path	ເສັ້ນທາງປິດ
 	Cloud	ກ້ອນເມກ
 	Clouds	ກ້ອນເມກ
@@ -344,7 +341,6 @@
 	Free and open source (MIT OR Apache-2.0), written in Rust.	ຟຣີ ແລະ ໂອເພັນຊອດ (MIT OR Apache-2.0), ຂຽນດ້ວຍ Rust.
 	From template	ຈາກແມ່ແບບ
 	From template / project	ຈາກແມ່ແບບ / ໂຄງການ
-	Full	ເຕັມ
 	Full Scene	ທັງສາກ
 	General export parameters	ພາຣາມິເຕີການສົ່ງອອກທົ່ວໄປ
 	General properties	ຄຸນສົມບັດທົ່ວໄປ
@@ -388,7 +384,6 @@
 	Hide all	ເຊື່ອງທັງໝົດ
 	Hide UI	ເຊື່ອງ UI
 	Hide while painting	ເຊື່ອງລະຫວ່າງລະບາຍສີ
-	High	ສູງ
 	High Definition Mesh (HP)	ໂຄງຕາໜ່າງຄວາມລະອຽດສູງ (HP)
 	High Poly Mesh Suffix	ຄຳລົງທ້າຍໂຄງຕາໜ່າງ High Poly
 	High Poly Scene	ສາກ High Poly
@@ -458,7 +453,6 @@
 	Light elevation (degrees)	ມຸມຍົກແສງ (ອົງສາ)
 	Light intensity	ຄວາມເຂັ້ມແສງ
 	Lighten (Max)	ເຮັດໃຫ້ສະຫວ່າງ (Max)
-	Lightness	ຄວາມສະຫວ່າງ
 	Linear burn	ເພີ່ມຄວາມມືດເຊີງເສັ້ນ
 	Linear dodge (Add)	ເພີ່ມຄວາມສະຫວ່າງເຊີງເສັ້ນ (ບວກ)
 	Linear light	ແສງເຊີງເສັ້ນ
@@ -469,7 +463,6 @@
 	Loaded UI layout {path}	ໂຫຼດການຈັດວາງ UI ແລ້ວ: {path}
 	Lock Output Size	ລັອກຂະໜາດຜົນອອກ
 	Log	ບັນທຶກລະບົບ
-	Low	ຕ່ຳ
 	Low Poly Mesh Suffix	ຄຳລົງທ້າຍໂຄງຕາໜ່າງ Low Poly
 	Made by the ArtCraft team and community.	ສ້າງໂດຍທີມງານ ArtCraft ແລະ ຊຸມຊົນ.
 	Magenta / green	ສີບານເຢັນ / ຂຽວ
@@ -566,7 +559,6 @@
 	Offset up	ເລື່ອນຂຶ້ນເທິງ
 	Offset {axis}	ເລື່ອນ {axis}
 	Offsets the textures by the height channel, at the height to normal strength	ເລື່ອນເທັກເຈີຕາມຊ່ອງຄວາມສູງ ດ້ວຍຄວາມແຮງຈາກຄວາມສູງເປັນນໍມອລ
-	On	ເປີດ
 	Only Same Mesh Name	ສະເພາະຊື່ໂຄງຕາໜ່າງດຽວກັນ
 	op	ທຶບແສງ
 	Open in MaterialCraft	ເປີດໃນ MaterialCraft
@@ -655,8 +647,8 @@
 	Records the stack up to this layer. Fill effects in masks (and fill layers) above can read it as a source.	ບັນທຶກກອງຊັ້ນຈົນເຖິງຊັ້ນນີ້. ເອັບເຟັກການຕື່ມໃນໜ້າກາກ (ແລະ ຊັ້ນຕື່ມ) ທີ່ຢູ່ດ້ານເທິງສາມາດອ່ານມັນເປັນແຫຼ່ງຂໍ້ມູນໄດ້.
 	Rectangle fill	ຕື່ມຮູບສີ່ຫຼ່ຽມ
 	Reimport mesh	ນຳເຂົ້າໂຄງຕາໜ່າງຄືນໃໝ່
-	Relative to Bounding Box	ສຳພັດກັບກ່ອງຂອບເຂດ
-	Relative to Low Mesh	ສຳພັດກັບໂຄງຕາໜ່າງຄວາມລະອຽດຕ່ຳ
+	Relative to Bounding Box	ສຳພັນກັບກ່ອງຂອບເຂດ
+	Relative to Low Mesh	ສຳພັນກັບໂຄງຕາໜ່າງຄວາມລະອຽດຕ່ຳ
 	Relative to Min/Max	ສຳພັດກັບຄ່າຕ່ຳສຸດ/ສູງສຸດ
 	Relative to Ray Distances	ສຳພັດກັບໄລຍະທາງລັງສີ
 	Relative to the bounding box diagonal.	ສຳພັດກັບເສັ້ນທະແຍງມຸມຂອງກ່ອງຂອບເຂດ.
@@ -745,7 +737,6 @@
 	Selection mode	ໂໝດການເລືອກ
 	Self Intersection	ການຕັດກັນເອງ
 	Self Occlusion	ການບັງແສງຕົວເອງ
-	Settings	ການຕັ້ງຄ່າ
 	Settings...	ການຕັ້ງຄ່າ...
 	Shader instance	ຕົວສຳເນົາອ້າງອີງເຊດເດີ
 	Shader Settings	ການຕັ້ງຄ່າເຊດເດີ
@@ -810,7 +801,6 @@
 	Subsampling 4x4	ການເກັບຕົວຢ່າງຍ່ອຍ 4x4
 	Subsampling 8x8	ການເກັບຕົວຢ່າງຍ່ອຍ 8x8
 	Subsurface scattering	ການກະຈາຍແສງໃຕ້ຜິວ
-	Subtract	ລົບ
 	Symmetry	ຄວາມສົມມາດ
 	Symmetry color display	ການສະແດງສີຄວາມສົມມາດ
 	Symmetry settings	ການຕັ້ງຄ່າຄວາມສົມມາດ
