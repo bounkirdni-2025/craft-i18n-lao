@@ -1322,7 +1322,7 @@
 	Percent	ເປີເຊັນ
 	Perceptual	ຕາມການຮັບຮູ້
 	Perspective Warp is not active	ການດັດພາບຕາມທັດສະນີຍະພາບບໍ່ໄດ້ເຮັດວຽກຢູ່
-	Perspective Warp: draw planes along the image's perspective, then switch to Warp	ການດັດພາບຕາມທັດສະນີຍະພາບ: ແຕ້ມລະນhistoryາບຕາມທັດສະນີຍະພາບຂອງຮູບ ແລ້ວປ່ຽນໄປເປັນການດັດພາບ
+	Perspective Warp: draw planes along the image's perspective, then switch to Warp	ການດັດພາບຕາມທັດສະນີຍະພາບ: ແຕ້ມລະນາບຕາມທັດສະນີຍະພາບຂອງຮູບ ແລ້ວປ່ຽນໄປເປັນການດັດພາບ
 	Photo Filter	ຟິວເຕີຮູບພາບ
 	PhotoCraft	PhotoCraft
 	PhotoCraft Manages Colors	PhotoCraft ຈັດການສີເອງ
@@ -1348,7 +1348,7 @@
 	Pressure	ແຮງກົດ
 	Pressure for Opacity	ໃຊ້ແຮງກົດສຳລັບຄວາມທຶບແສງ
 	Pressure for Size	ໃຊ້ແຮງກົດສຳລັບຂະໜາດ
-	Prevent auto-nesting in and out of Artboards and Frames	ປ້ອງກັນການຈັດຊ້ອນອັດຕະໂນມັດເຂົ້າ-ອອກ ພື້ນທີ່ເຮັດວຽກ ແລະ ເຟຣມ
+	Prevent auto-nesting in and out of Artboards and Frames	ປ້ອງກັນການຈັດຊ້ອນອັດຕະໂນມັດເຂົ້າ-ອອກ ອາດບອດ ແລະ ເຟຣມ
 	Preview	ສະແດງຕົວຢ່າງ
 	Previous frame	ເຟຣມກ່ອນໜ້າ
 	Previous note	ໂນ້ດກ່ອນໜ້າ
@@ -1383,12 +1383,12 @@
 	Reflected Gradient	ສີໄລ່ລະດັບແບບສະທ້ອນ
 	Registration Marks	ເຄື່ອງໝາຍທາບຕຳແໜ່ງພິມ
 	Regular	ປົກກະຕິ
-	Relative	ສຳພັດ
-	Relative Colorimetric	ການທຽບຄ່າສີແບບສຳພັດ
+	Relative	ສຳພັນ
+	Relative Colorimetric	ການທຽບຄ່າສີແບບສຳພັນ
 	Remove	ລຶບອອກ
 	Remove All Pins	ລຶບໝຸດທັງໝົດ
 	Remove Background	ລຶບພື້ນຫຼັງອອກ
-	Remove Planes	ລຶບລະນhistoryາບອອກ
+	Remove Planes	ລຶບລະນາບອອກ
 	Remove stop	ລຶບຈຸດຢຸດສີ
 	Remove variable	ລຶບຕົວປ່ຽນ
 	Rename	ປ່ຽນຊື່
@@ -2033,7 +2033,7 @@
 	Divide	ຫານ
 	Luminosity	ຄວາມສະຫວ່າງ
 @plural	{n} sample|{n} samples	{n} ຕົວຢ່າງ
-	{added}, {removed} subtracted	ຍົກເວັ້ນ {added}, {removed}
+	{added}, {removed} subtracted	{added}, ຫັກອອກ {removed}
 	Adjustment Preview	ຕົວຢ່າງການປັບແຕ່ງ
 	Airbrush: keeps depositing paint while the pointer rests.	ແອຣ໌ບຣັຊ: ພົ່ນສີຕໍ່ເນື່ອງເຖິງແມ່ນວ່າຕົວຊີ້ເມົາສ໌ຢຸດນິ້ງ.
 	Angle:	ມຸມ:
@@ -2841,7 +2841,7 @@ cameraRaw	Color	ສີ
 	Short Lines	ເສັ້ນສັ້ນ
 	Short Strokes	ເສັ້ນແຕ້ມສັ້ນ
 	Simple	ລຽບງ່າຍ
-	Sine	ຊາຍ
+	Sine	ໄຊນ໌ (Sine)
 	Sketch	ສະເກັດສ໌
 	Smudge Stick	ແທ່ງຖູເກລ່ຍ
 	Snowflakes	ເກັດຫິມະ
