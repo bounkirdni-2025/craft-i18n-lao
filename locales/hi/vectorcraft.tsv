@@ -230,7 +230,7 @@
 	All Affected Objects	सभी प्रभावित ऑब्जेक्ट्स
 	All Artwork Above	ऊपर का सारा आर्टवर्क
 	All categories	सभी श्रेणियाँ
-	All colours are within the CMYK gamut	सभी रंग CMYK गैमट के भीतर हैं
+@msg	All colors are within the CMYK gamut	सभी रंग CMYK गैमट के भीतर हैं
 	All in One Folder	सब एक फ़ोल्डर में
 	All on Active Artboard	सक्रिय आर्टबोर्ड पर सब
 	All on Same Layers	समान लेयर्स पर सब
@@ -602,7 +602,7 @@ axis	Both	दोनों
 	Closing bracket with no opening one	बिना खुले कोष्ठक के बंद कोष्ठक
 @msg	closing needs three anchors	बंद करने के लिए तीन एंकर चाहिए
 	Clumped	गुच्छेदार
-	CMYK colours print with their own values; off, they go through the colour settings too.	CMYK रंग अपने मानों से प्रिंट होते हैं; बंद होने पर, वे भी रंग सेटिंग्स से होकर जाते हैं।
+	CMYK colors print with their own values; off, they go through the color settings too.	CMYK रंग अपने मानों से प्रिंट होते हैं; बंद होने पर, वे भी रंग सेटिंग्स से होकर जाते हैं।
 	CMYK Equivalents	CMYK समकक्ष
 	CMYK profile in effect	प्रभावी CMYK प्रोफ़ाइल
 	Collapse Panels to Icons	पैनल्स को आइकन में समेटें
@@ -670,7 +670,7 @@ axis	Both	दोनों
 	Complementary 2	पूरक 2
 	Complete	संपूर्ण
 	Complexity:	जटिलता:
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	कंपोज़िट रंग इसमें बदले जाते हैं; CMYK प्रोफ़ाइल होने पर सेपरेशंस इसी से अलग होते हैं।
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	कंपोज़िट रंग इसमें बदले जाते हैं; CMYK प्रोफ़ाइल होने पर सेपरेशंस इसी से अलग होते हैं।
 	Compound	संयुक्त
 	Compound 2	संयुक्त 2
 	Compound Path	कंपाउंड पाथ
@@ -1574,7 +1574,7 @@ effect	Horizontal	क्षैतिज
 	Horizontal Plane	क्षैतिज प्लेन
 	Horizontal Scale %	क्षैतिज स्केल %
 	Horizontal:	क्षैतिज:
-	How colours outside the press's gamut are separated.	प्रेस के गैमट से बाहर के रंग कैसे अलग होते हैं।
+	How colors outside the press's gamut are separated.	प्रेस के गैमट से बाहर के रंग कैसे अलग होते हैं।
 	HTML and Images	HTML और इमेज
 	Hyphen Limit:	हाइफ़न सीमा:
 	Hyphenate	हाइफ़नेट करें

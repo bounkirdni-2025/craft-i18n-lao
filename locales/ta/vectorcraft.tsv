@@ -47,9 +47,11 @@
 	Font sources	எழுத்துரு மூலங்கள்
 	Font store	எழுத்துருச் சேமிப்பகம்
 @id	fontPicker.classScript	தொடரெழுத்து
+@id	fontPicker.formatVariable	மாறி எழுத்துரு
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	நிறுவப்படாத எழுத்துருக்களின் மாதிரி, நீங்கள் அவற்றை முன்காட்சி பார்த்த பிறகு காட்டப்படும். நீங்கள் அனுமதிக்கும் வரை எதுவும் பதிவிறக்கப்படாது.
 	Fonts you install from Browse go here, for every Craft app.	“உலாவு” தாவலிலிருந்து நீங்கள் நிறுவும் எழுத்துருக்கள், எல்லா Craft செயலிகளுக்காகவும் இங்கே இடம்பெறும்.
 @id	fontsBrowse.tabInstalled	நிறுவப்பட்டவை
+@id	fontsBrowse.variable	மாறி எழுத்துரு
 @id	fontsPanel.display	தலைப்பு எழுத்து
 	From each font's source, only when you install or preview a font.	ஒவ்வொரு எழுத்துருவின் மூலத்திலிருந்து, நீங்கள் ஓர் எழுத்துருவை நிறுவும்போது அல்லது முன்காட்சி பார்க்கும்போது மட்டும்.
 	Handwriting	கையெழுத்து

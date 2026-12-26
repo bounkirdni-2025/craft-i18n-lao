@@ -608,7 +608,7 @@ axis	Both	ທັງສອງດ້ານ
 @msg	closing needs three anchors	ການປິດເສັ້ນຕ້ອງມີຈຸດຍຶດຢ່າງໜ້ອຍສາມຈຸດ
 	Clumped	ເກາະກຸ່ມ
 	CMYK	CMYK
-	CMYK colours print with their own values; off, they go through the colour settings too.	ສີ CMYK ຈະພິມດ້ວຍຄ່າຂອງມັນເອງ; ຫາກປິດ, ສີຈະຜ່ານການຕັ້ງຄ່າສີເຊັ່ນກັນ.
+	CMYK colors print with their own values; off, they go through the color settings too.	ສີ CMYK ຈະພິມດ້ວຍຄ່າຂອງມັນເອງ; ຫາກປິດ, ສີຈະຜ່ານການຕັ້ງຄ່າສີເຊັ່ນກັນ.
 	Coarse Dots	ຈຸດໃຫຍ່ຫຍາບ
 	Collapse Panels to Icons	ຫຍໍ້ແຜງເປັນໄອຄອນ
 	Collapse to Icons	ຫຍໍ້ເປັນໄອຄອນ
@@ -672,7 +672,7 @@ axis	Both	ທັງສອງດ້ານ
 	Compiled script: ask its author for the .jsx file	ສະຄຣິບຖືກຄອມໄພລ໌: ໃຫ້ຂໍໄຟລ໌ .jsx ຈາກຜູ້ຂຽນ
 	Complement	ສີກົງກັນຂ້າມ
 	Complexity:	ຄວາມຊັບຊ້ອນ:
-	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	ສີປະສົມຈະຖືກແປງໄປເປັນໂປຣໄຟລ໌ນີ້; ສ່ວນການແຍກສີຈະແຍກດ້ວຍໂປຣໄຟລ໌ນີ້ເມື່ອເປັນໂປຣໄຟລ໌ CMYK.
+	Composite colors are converted to it; separations separate with it when it is a CMYK profile.	ສີປະສົມຈະຖືກແປງໄປເປັນໂປຣໄຟລ໌ນີ້; ສ່ວນການແຍກສີຈະແຍກດ້ວຍໂປຣໄຟລ໌ນີ້ເມື່ອເປັນໂປຣໄຟລ໌ CMYK.
 	Composite fonts	ຟອນປະສົມ
 	Compound Path	ເສັ້ນພາທປະສົມ (Compound Path)
 @msg	compound paths can only contain paths	ເສັ້ນພາທປະສົມສາມາດບັນຈຸໄດ້ສະເພາະເສັ້ນພາທເທົ່ານັ້ນ
@@ -1320,6 +1320,7 @@ axis	Both	ທັງສອງດ້ານ
 	Font store	ຄັງຟອນ
 	Font:	ຟອນຕ໌:
 @id	fontPicker.classScript	ຕົວຂຽນ
+@id	fontPicker.formatVariable	ປ່ຽນແປງໄດ້
 	Fonts	ຟອນຕ໌
 	Fonts in Document	ຟອນຕ໌ໃນເອກະສານ
 	Fonts in Document: {count}	ຟອນຕ໌ໃນເອກະສານ: {count}
@@ -1327,6 +1328,7 @@ axis	Both	ທັງສອງດ້ານ
 	Fonts that aren't installed show a sample once you preview them. Nothing is downloaded until you allow it.	ຟອນທີ່ຍັງບໍ່ໄດ້ຕິດຕັ້ງຈະສະແດງຕົວຢ່າງເມື່ອທ່ານເປີດເບິ່ງຕົວຢ່າງ. ຈະບໍ່ມີຫຍັງຖືກດາວໂຫຼດຈົນກວ່າທ່ານຈະອະນຸຍາດ.
 	Fonts whose licence doesn't allow embedding are not copied.	ຟອນຕ໌ທີ່ໃບອະນຸຍາດບໍ່ອະນຸຍາດໃຫ້ຝັງຈະບໍ່ຖືກສຳເນົາ.
 	Fonts you install from Browse go here, for every Craft app.	ຟອນທີ່ທ່ານຕິດຕັ້ງຈາກ “ເລືອກເບິ່ງ” ຈະຢູ່ບ່ອນນີ້ ແລະ ໃຊ້ໄດ້ໃນທຸກແອັບ Craft.
+@id	fontsBrowse.variable	ປ່ຽນແປງໄດ້
 @id	fontsPanel.display	ສຳລັບຫົວຂໍ້
 	Force	ບັງຄັບ
 	Forced Line Break	ບັງຄັບຂຶ້ນແຖວໃໝ່
@@ -1516,7 +1518,7 @@ effect	Horizontal	ລວງນອນ
 	Horizontal Plane	ລະນາບແນວນອນ
 	Horizontal Scale %	ອັດຕາສ່ວນລວງນອນ %
 	Horizontal:	ລວງນອນ:
-	How colours outside the press's gamut are separated.	ວິທີແຍກສີທີ່ຢູ່ນອກຂອບເຂດສີຂອງເຄື່ອງພິມ.
+	How colors outside the press's gamut are separated.	ວິທີແຍກສີທີ່ຢູ່ນອກຂອບເຂດສີຂອງເຄື່ອງພິມ.
 	Hue	ໂທນສີ (Hue)
 	Hyphenate	ໃສ່ຂີດຕໍ່
 	Hyphenation	ການໃສ່ຂີດຕໍ່
@@ -4037,6 +4039,9 @@ effect	Vertical	ລວງຕັ້ງ
 	{what} {percent}	{what} {percent}
 	{what} {percent} %	{what} {percent}%
 	{what}…	{what}…
+	CMYK colours print with their own values; off, they go through the colour settings too.	ສີ CMYK ຈະພິມດ້ວຍຄ່າຂອງມັນເອງ; ຫາກປິດ, ສີຈະຜ່ານການຕັ້ງຄ່າສີເຊັ່ນກັນ.
+	Composite colours are converted to it; separations separate with it when it is a CMYK profile.	ສີປະສົມຈະຖືກແປງໄປເປັນໂປຣໄຟລ໌ນີ້; ສ່ວນການແຍກສີຈະແຍກດ້ວຍໂປຣໄຟລ໌ນີ້ເມື່ອເປັນໂປຣໄຟລ໌ CMYK.
+	How colours outside the press's gamut are separated.	ວິທີແຍກສີທີ່ຢູ່ນອກຂອບເຂດສີຂອງເຄື່ອງພິມ.
 	 cancels  |  Double-click the tool for options	 ຍົກເລີກ  |  ກົດສອງເທື່ອທີ່ເຄື່ອງມືເພື່ອເບິ່ງຕົວເລືອກ
 	 out from a highlighted edge to place its dimension  |  	 ອອກຈາກຂອບທີ່ເນັ້ນໄວ້ເພື່ອວາງເສັ້ນບອກຂະໜາດ  |  
 	1 bit	1 ບິດ
